@@ -16,13 +16,24 @@ namespace libmanagement
         {
             InitializeComponent();
         }
-        public event EventHandler Cancelled;
+
+
+
         private void button1_Click(object sender, EventArgs e)
         {
             MessageBox.Show("Added Successfully");
-            Cancelled?.Invoke(this, EventArgs.Empty);
-            return;
 
+            Main parentForm = this.ParentForm as Main; if (parentForm != null)
+            {
+                parentForm.ShowUserControl(new UCHorror());
+                UCHorror ucHorror = new UCHorror();
+                this.Controls.Add(ucHorror);
+            }
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            
         }
     }
 }

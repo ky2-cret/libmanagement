@@ -18,17 +18,30 @@ namespace libmanagement
         {
             InitializeComponent();
         }
-
-        private void flowLayoutPanel1_Paint(object sender, PaintEventArgs e)
+         public void main_Load(object sender, EventArgs e)
         {
+            pictureBox2.Visible = true;
+        }
 
+        public void ShowUserControl(UserControl uc)
+        {
+            panel3.Controls.Clear();
+            uc.Dock = DockStyle.Fill;
+            panel3.Controls.Add(uc);
+        }
+
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+           
         }
 
         private void pictureBox1_Click(object sender, EventArgs e)
         {
             pictureBox1.Visible = false;
             UC uc = new UC();
-            flowLayoutPanel1.Controls.Add(uc);
+            panel3.Controls.Add(uc);
+            pictureBox2.Visible = false;
         }
 
         private void button4_Click(object sender, EventArgs e)
@@ -39,13 +52,21 @@ namespace libmanagement
         private void button6_Click(object sender, EventArgs e)
         {
             pictureBox1.Visible = false;
+           
         }
 
         private void pictureBox2_Click(object sender, EventArgs e)
         {
            pictureBox2.Visible = false;
             UC uc = new UC();   
-            flowLayoutPanel1.Controls.Add(uc);
+            panel3.Controls.Add(uc);
+
+           pictureBox2.BringToFront();
+        }
+
+        public void panel3_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

@@ -117,6 +117,12 @@
     <Compile Include="UC.Designer.cs">
       <DependentUpon>UC.cs</DependentUpon>
     </Compile>
+    <Compile Include="UCHorror.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UCHorror.Designer.cs">
+      <DependentUpon>UCHorror.cs</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
@@ -134,6 +140,9 @@
     </Compile>
     <EmbeddedResource Include="UC.resx">
       <DependentUpon>UC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCHorror.resx">
+      <DependentUpon>UCHorror.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
